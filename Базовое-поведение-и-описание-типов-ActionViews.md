@@ -161,7 +161,7 @@ setVisibility(View.VISIBLE, contentView)
   * Можно установить ButtonClickListener:  
 `fun setButtonClickListener(onClickListener: View.OnClickListener)`
   * При использовании EmptyContentView в вашей реализации ViewModel нужно **обязательно** устанавливать значение в параметр isContentEmpty, чтобы EmptyContentView отображалась корректно:  
-`isContentEmpty.postValue(data.value!!.isEmpty())` или `isContentEmpty.value = data.value!!.isEmpty()`  
+`view.emptyContentActionView.isContentEmpty = data.isEmpty()`  
 * **Готовые реализации**:  
   * [EmptyContentView](https://github.com/tanchuev/ActionViews-MVP/wiki/%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D1%8B%D1%85-%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B9-ActionViews#emptycontentview)
 
