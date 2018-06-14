@@ -1,0 +1,21 @@
+Если в разных экранах вы часто используете какую-либо реализацию ActionView с одинаковыми параметрами, то вы можете вынести его в отдельный layout файл:
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<com.tanchuev.actionviews.mvp.widget.NoInternetView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/noInternetView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="center"
+    android:background="@color/white"
+    android:gravity="center"
+    android:visibility="gone"
+    app:buttonText="@string/tryAgain"
+    app:icon="@drawable/ic_no_internet"
+    app:text="@string/errorNoInternet" />
+```
+
+И В layout-файлах экранов просто добавляете следующий код:
+```xml
+<include layout="@layout/название_вашего_layout_файла" />
+```
